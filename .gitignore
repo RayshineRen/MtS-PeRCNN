@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Outputs & caches
+cache/
+results/
+checkpoints/
+*.pt
+*.pth
+*.npy
+*.mat
+*.log
